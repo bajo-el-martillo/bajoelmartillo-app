@@ -14,6 +14,7 @@ export default function Home() {
     >
       <h1>Bajo el Martillo</h1>
       <p>¡Hola mundo!</p>
+      <p>Hallo Welt!</p>
       <p>El sitio está en construcción.</p>
     </main>
   );
