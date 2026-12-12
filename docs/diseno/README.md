@@ -9,8 +9,18 @@ Diseño de la aplicación para que otro agente la codifique sin volver a tomar d
 | [01-arquitectura.md](./01-arquitectura.md) | Stack, reglas de dónde vive cada cosa, flujos, puja híbrida, tiempo real, notificaciones, seguridad, despliegue y pruebas |
 | [02-datos.md](./02-datos.md) | Enums, tablas, políticas de seguridad, funciones RPC, disparadores y buckets de Storage |
 | [03-backlog.md](./03-backlog.md) | Fases, tareas y criterios de aceptación |
+| [04-progreso.md](./04-progreso.md) | Estado de cada tarea del backlog, en orden de ejecución |
 
-Orden de lectura: este archivo, luego 01, 02 y 03.
+Orden de lectura: este archivo, luego 01, 02 y 03; 04 se consulta y actualiza al avanzar.
+
+## Cómo avanzar el plan
+
+Las tareas se hacen **de a una, en el orden de 04-progreso**. El flujo `/flujo` (definido para OpenCode, Claude Code y Command Code) codifica y revisa una tarea:
+
+- `/flujo` **sin argumentos** toma la primera tarea marcada `[ ]` de `04-progreso.md` y, si la revisión aprueba, la marca `[x]`.
+- `/flujo F0.2 Conexión a Supabase` toma una tarea concreta.
+
+El flujo no commitea: cada tarea terminada y aprobada se revisa, se commitea y se abre como PR contra `main` antes de pasar a la siguiente.
 
 Prompt sugerido para el agente que codifica:
 
