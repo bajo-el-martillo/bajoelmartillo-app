@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(ls:*)",
+      "Shell(grep:*)",
+      "Shell(command:*)"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}
