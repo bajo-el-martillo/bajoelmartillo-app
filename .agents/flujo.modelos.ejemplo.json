@@ -1,0 +1,4 @@
+{
+  "codificador": "openai/gpt-5.2",
+  "revisor": "openai/gpt-6.1-sol"
+}

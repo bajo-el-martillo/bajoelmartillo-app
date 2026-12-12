@@ -3,7 +3,21 @@
     "allow": [
       "Shell(ls:*)",
       "Shell(grep:*)",
-      "Shell(command:*)"
+      "Shell(command:*)",
+      "Shell(node -v)",
+      "Shell(npm:*)",
+      "Shell(git:*)",
+      "Shell(npx --yes shadcn@latest init --help)",
+      "Shell(npx --yes shadcn@latest init --base radix --css-variables --no-rtl --yes < /dev/null)",
+      "Shell(npx --yes shadcn@latest init --base radix --preset nova --css-variables --no-rtl --yes < /dev/null)",
+      "Shell(df -h / /System/Volumes/Data 2>/dev/null; du -sh node_modules 2>/dev/null; du -sh ~/.npm 2>/dev/null)",
+      "Shell(npx --yes shadcn@latest add button card badge --yes < /dev/null)",
+      "Shell(node -e const p=require('./node_modules/cn/package.json'); console.log(p.name, p.version, p.description, p.main||p.exports))",
+      "Shell(node -e const {cn}=require('./node_modules/cn'); console.log(typeof cn, cn('a','b',{c:true})))",
+      "Shell(rm:*)",
+      "Shell(node -p require('typescript/package.json').version)",
+      "Shell(gh:*)",
+      "Shell(for sha in 7062410 cf1ed04 3e98a2c e47d243; do echo \"--- $sha\"; gh api repos/bajo-el-martillo/bajoelmartillo-app/commits/$sha/status -q '.state + \" \" + ([.statuses[].context] | join(\", \"))' 2>&1; done)"
     ],
     "deny": [],
     "defaultMode": "default"
